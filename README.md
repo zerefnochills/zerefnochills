@@ -1,107 +1,55 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/banner.svg" width="100%" alt="Deepak Pandey, captain of the No-Chill Pirates" />
+</div>
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/quote.svg" width="100%" alt="“As long as I’m alive, there are infinite chances.” — Monkey D. Luffy" />
+# Hey, I’m Deepak 👋
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/banner.svg" width="100%" alt="Deepak Pandey, Captain of the No-Chill Pirates" />
+I’m a developer in Delhi. Around here I go by `zerefnochills`. I like the bit of a project where a tiny detail changes how the whole thing works. The `#` in a share link, for instance. I ended up building a file-sharing app around what happens on either side of that character.
 
-<a href="https://github.com/zerefnochills">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=F5C542&center=true&vCenter=true&width=760&lines=Setting+sail+for+the+Grand+Line+of+code...;Writing+code%2C+chasing+the+dream;Never+stop+sailing%2C+never+stop+shipping;I%27m+gonna+be+King+of+the+Coders!" alt="Typing animation" />
-</a>
+Also, yes, my GitHub profile has a wanted poster. Give a One Piece fan access to SVG and these things happen.
 
-<br/>
+## Two repos I’d show you first
 
-<img src="https://img.shields.io/github/followers/zerefnochills?style=for-the-badge&logo=github&label=Crew%20Mates&color=B71C1C&labelColor=0B1A2E" alt="Followers" />
-<img src="https://img.shields.io/badge/Pirate%20Rank-Rising%20Rookie-F5C542?style=for-the-badge&labelColor=0B1A2E" alt="Rank" />
-<img src="https://img.shields.io/badge/Bounty-%E0%B8%BF100%2C000%2C000-0B3C5D?style=for-the-badge&labelColor=0B1A2E" alt="Bounty" />
+**Ember** started with a question you can ask in one breath. Can I send someone a file without either of us signing up? The file is encrypted on the sender’s device. The clever little bit is where the key goes. It sits after the `#` in the share link, so the browser can read it and the relay never gets it in the HTTP request. There’s a Rust core under the hood if that’s your kind of reading. [Look inside Ember →](https://github.com/zerefnochills/ember-private-file-sharing)
 
-<br/><br/>
+**BIS Hybrid RAG** is a search problem I worked on for the IIT Tirupati × SS BIS hackathon. A person describes a product in everyday language. Somewhere in the Bureau of Indian Standards catalogue is the document they need, often worded quite differently. The system combines keyword matches from BM25 with semantic matches from FAISS, then reranks the shortlist. My favourite part is the search trace. You can follow a query through the pipeline and see where a result picked up its rank. [Follow the retrieval pipeline →](https://github.com/zerefnochills/BIS-HYBRID-RAG-SYSTEM)
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/wanted-poster.svg" width="340" alt="Wanted poster: Deepak Pandey, dead or alive" />
+## What’s on my workbench
 
-<br/><br/>
+| When I’m working on… | Tools I reach for |
+| --- | --- |
+| A screen someone has to use | TypeScript, React, Next.js, Flutter, Figma |
+| What happens after the click | Rust, Node.js, Python, FastAPI, PostgreSQL, SQLite |
+| Getting the thing running | Bash, Linux, Git, Docker |
+| A detour into graphics or hardware | Three.js, Blender, Arduino, Raspberry Pi |
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-log.svg" width="100%" alt="Captain’s Log" />
+## Aboard the No-Chill Pirates
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/captains-log.svg" width="100%" alt="Captain’s log: Deepak Pandey, @zerefnochills, crew of the No-Chill Pirates" />
+Franky gets infrastructure. Robin gets the docs. Zoro gets the backend, which does raise a few questions about who’s in charge of routing.
 
-<br/>
+<details>
+<summary><strong>Meet the crew and see the wanted poster</strong></summary>
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-crew.svg" width="100%" alt="The Crew" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/wanted-poster.svg" width="280" alt="Deepak’s One Piece wanted poster" />
+</p>
+<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/crew.svg" width="100%" alt="The Straw Hats as a dev team, with Nami on UI, Chopper debugging, and Brook on music" />
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/crew.svg" width="100%" alt="My crew, mapped to the Straw Hat Pirates" />
+</details>
 
-<br/>
+<details>
+<summary><strong>Open the ship’s log</strong></summary>
 
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-arsenal.svg" width="100%" alt="Tech Arsenal of the Grand Line" />
+<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/stats.svg" width="100%" alt="Bounty board with GitHub activity and language stats" />
+<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/contributions.svg" width="100%" alt="A pirate ship sailing across my contribution calendar" />
+<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/concert.svg" width="100%" alt="Brook’s concert hall, with an animated equalizer" />
 
-<!--
-  Edit the icon IDs after "i=" to match YOUR stack. Full list: https://skillicons.dev
--->
+</details>
 
-<b>East Blue: core languages</b><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,php,html,css,bash,md,latex&perline=10" alt="Core languages" />
-<br/><br/>
+## Say hi
 
-<b>Alabasta: frontend & UI</b><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,flutter,tailwind,sass,threejs,vite,figma,xd&perline=10" alt="Frontend" />
-<br/><br/>
+If you try one of my projects, I’d love to hear where you got stuck. “I tapped this and expected something else” is exactly the kind of issue I like getting.
 
-<b>Water 7: backend, APIs & databases</b><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,postgres,mysql,mongodb,sqlite,supabase,nuxt&perline=10" alt="Backend" />
-<br/><br/>
-
-<b>Skypiea: cloud, DevOps & CI/CD</b><br/>
-<img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp,vercel,firebase,npm,bun&perline=8" alt="Cloud and DevOps" />
-<br/><br/>
-
-<b>Wano: tools & platforms</b><br/>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,kali,git,vscode,postman,electron&perline=8" alt="Tools" />
-<br/><br/>
-
-<b>Dressrosa: design, animation & video</b><br/>
-<img src="https://skillicons.dev/icons?i=blender,unity,ps,pr,ae,figma&perline=6" alt="Design" />
-<br/><br/>
-
-<b>Laugh Tale: AI, hardware & embedded</b><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,arduino,raspberrypi&perline=3" alt="AI and hardware" />
-<br/><br/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-bounty.svg" width="100%" alt="Bounty Board" />
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/stats.svg" width="100%" alt="Bounty board: followers, repositories, stars, commits, languages and streaks" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-chart.svg" width="100%" alt="Log Pose: Contribution Voyage" />
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/contributions.svg" width="100%" alt="Contribution calendar with a pirate ship sailing above it" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-concert.svg" width="100%" alt="Brook’s Concert Hall" />
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/concert.svg" width="100%" alt="Animated equalizer: Yohoho! Code hits harder with a soundtrack." />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/h-connect.svg" width="100%" alt="Set Sail With Me" />
-
-<!--
-  Replace the three YOUR_... links below. Delete any badge you don't want.
--->
-<a href="https://github.com/zerefnochills"><img src="https://img.shields.io/badge/GitHub-zerefnochills-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1A2E" alt="GitHub" /></a>
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Island-F5C542?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0B1A2E" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Send%20a%20Den%20Den%20Mushi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1A2E" alt="LinkedIn" /></a>
-<a href="https://x.com/YOUR_X_HANDLE"><img src="https://img.shields.io/badge/X-Follow%20the%20voyage-1DA1F2?style=for-the-badge&logo=x&logoColor=white&labelColor=0B1A2E" alt="X" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=zerefnochills&label=Sailors%20Visited&color=B71C1C&style=for-the-badge" alt="Profile views" />
-
-<br/><br/>
+[Portfolio](https://zerefnochills.vercel.app) · [LinkedIn](https://www.linkedin.com/in/deepak-pandey-459080369/) · [More repos](https://github.com/zerefnochills?tab=repositories)
 
 <img src="https://raw.githubusercontent.com/zerefnochills/zerefnochills/main/assets/footer.svg" width="100%" alt="The adventure continues…" />
-
-</div>
