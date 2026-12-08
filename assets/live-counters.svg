@@ -46,7 +46,7 @@
   <circle cx="58" cy="62" r="31" fill="#2ecc71" fill-opacity=".14" stroke="#2ecc71" stroke-opacity=".6" stroke-width="2"/>
   <text class="emo" x="58" y="73" text-anchor="middle">⚔️</text>
   <text class="lbl" x="108" y="36" fill="#2ecc71">VOYAGES</text>
-  <text class="num" x="108" y="80">386</text>
+  <text class="num" x="108" y="80">387</text>
   <text class="sub" x="108" y="104">commits, past year</text>
 </g>
 <g transform="translate(440,150)">
