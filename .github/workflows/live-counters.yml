@@ -1,0 +1,45 @@
+name: Update live counters
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:         # lets you run it manually from the Actions tab
+  push:
+    paths:
+      - scripts/generate_counters.py
+      - .github/workflows/live-counters.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-counters
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate counters
+        env:
+          # Uses PROFILE_TOKEN if you add it (counts private contributions), else the built-in token.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          PROFILE_USER: zerefnochills
+        run: python scripts/generate_counters.py
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/live-counters.svg)" ]; then
+            echo "No change."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-counters.svg
+          git commit -m "chore: refresh live counters"
+          git push
