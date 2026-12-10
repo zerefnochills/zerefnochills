@@ -90,11 +90,11 @@
   <circle cx="68" cy="68" r="38" fill="none" stroke="#1a2e4a" stroke-width="7"/>
   <circle cx="68" cy="68" r="38" fill="none" stroke="#E74C3C" stroke-width="7" stroke-linecap="round"
     stroke-dasharray="238.76" stroke-dashoffset="238.76" transform="rotate(-90 68 68)">
-    <animate attributeName="stroke-dashoffset" from="238.76" to="222.8" dur="1.6s" begin=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></circle>
-  <text x="68" y="78" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#FFFFFF">2</text>
+    <animate attributeName="stroke-dashoffset" from="238.76" to="238.8" dur="1.6s" begin=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></circle>
+  <text x="68" y="78" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#FFFFFF">0</text>
   <text x="124" y="46" font-family="'Segoe UI', 'Trebuchet MS', Verdana, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#E74C3C">Current streak</text>
-  <text x="124" y="70" font-family="'Segoe UI', 'Trebuchet MS', Verdana, sans-serif" font-size="12" fill="#8fa3bd">days sailing without rest</text>
-  <text x="124" y="86" font-family="'Segoe UI', 'Trebuchet MS', Verdana, sans-serif" font-size="12" fill="#8fa3bd"></text>
+  <text x="124" y="70" font-family="'Segoe UI', 'Trebuchet MS', Verdana, sans-serif" font-size="12" fill="#8fa3bd">Hoist the sails and</text>
+  <text x="124" y="86" font-family="'Segoe UI', 'Trebuchet MS', Verdana, sans-serif" font-size="12" fill="#8fa3bd">make a commit today!</text>
   <text x="124" y="112" font-size="18" class="pulse">🔥</text>
 </g></g><g transform="translate(291 228)"><g class="pop" style="animation-delay:.95s">
   <rect width="278" height="132" rx="14" fill="url(#card)" stroke="#F5C542" stroke-opacity=".5"/>
