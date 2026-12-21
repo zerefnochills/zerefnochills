@@ -28,7 +28,7 @@
   <circle cx="58" cy="62" r="31" fill="#1fb6ff" fill-opacity=".14" stroke="#1fb6ff" stroke-opacity=".6" stroke-width="2"/>
   <text class="emo" x="58" y="73" text-anchor="middle">🚢</text>
   <text class="lbl" x="108" y="36" fill="#1fb6ff">SHIPS BUILT</text>
-  <text class="num" x="108" y="80">21</text>
+  <text class="num" x="108" y="80">22</text>
   <text class="sub" x="108" y="104">public repositories</text>
 </g>
 <g transform="translate(860,10)">
@@ -46,7 +46,7 @@
   <circle cx="58" cy="62" r="31" fill="#2ecc71" fill-opacity=".14" stroke="#2ecc71" stroke-opacity=".6" stroke-width="2"/>
   <text class="emo" x="58" y="73" text-anchor="middle">⚔️</text>
   <text class="lbl" x="108" y="36" fill="#2ecc71">VOYAGES</text>
-  <text class="num" x="108" y="80">387</text>
+  <text class="num" x="108" y="80">377</text>
   <text class="sub" x="108" y="104">commits, past year</text>
 </g>
 <g transform="translate(440,150)">
@@ -55,7 +55,7 @@
   <circle cx="58" cy="62" r="31" fill="#ff9a3c" fill-opacity=".14" stroke="#ff9a3c" stroke-opacity=".6" stroke-width="2"/>
   <text class="emo" x="58" y="73" text-anchor="middle">🔥</text>
   <text class="lbl" x="108" y="36" fill="#ff9a3c">CURRENT STREAK</text>
-  <text class="num" x="108" y="80">0</text>
+  <text class="num" x="108" y="80">1</text>
   <text class="sub" x="108" y="104">days in a row</text>
 </g>
 <g transform="translate(860,150)">
